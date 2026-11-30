@@ -1,4 +1,3 @@
-t,hs=map(int,input().split())
-chia=t//hs
-du=t-chia*hs
-print(chia,du)
+t,v,a=map(float,input().split())
+tb=((t*2)+(v*2)+a)/5
+print(f"{tb:.1f}")
