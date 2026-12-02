@@ -10,7 +10,7 @@ while dem<k:
     dem+=1
     c+=1
 for m in ds_sochinhphuong:
-    print(m,end=" ")'''
+    print(m,end=" ") '''
 k=int(input())
 for i in range(k):
     print((i**2),end=" ")
