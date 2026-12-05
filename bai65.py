@@ -4,7 +4,7 @@
 dem=len(n)
 x=0
 y=dem-1
-for i in range(dem):
+for i in range(dem//2): #chỉ cần duyệt đến lặp đến phần tử giữa
     if n[x] != n[y]:
         print("No")
         break
