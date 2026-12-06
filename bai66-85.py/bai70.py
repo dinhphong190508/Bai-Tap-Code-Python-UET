@@ -30,6 +30,7 @@ if kq != "":
     for y in range(len(kq)):
         if kq[y] == " ":
             dem+=1
+    print(dem+1)
 else:
     print(0)
 
